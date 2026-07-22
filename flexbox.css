@@ -1,0 +1,24 @@
+.flex-container {
+    display: flex;
+    background-color: #f1f1f1;
+   /*se puede utilizar en flex direction: row,column,column-reverse*/
+   flex-direction: row;
+
+   /*con el flex-wrap los objetos no rompen el contenedor responsive*/
+   flex-wrap:wrap;
+   justify-content: space-around;
+   align-content:flex-end;
+
+}
+
+.flex-container > div {
+    background-color: teal;
+    width: 100px;
+    margin: 10px;
+    line-height: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+
+}
